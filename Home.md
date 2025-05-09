@@ -122,7 +122,7 @@ Cette machine virtuelle héberge un **serveur intranet** pour simuler un environ
    - Partitionnement (LVM assisté)
 
 2. **Configuration du réseau en NAT avec redirection de ports**  
-   ![Port Forwarding](img/portnat.png)
+![Architecture](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/portnat.png)
 
 3. **Installation et configuration de NGINX**
    ```bash
@@ -476,33 +476,33 @@ sudo -u www-data php /var/www/nextcloud/occ maintenance:repair
 ip --br a  
 ping google.com
 ```
-![Internet check](img/internetcheck.png)
+![Internet check](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/internetcheck.png)
 
 ### Vérification des services
 ```bash
 systemctl status php8.2-fpm
 ```
-![Statut de PHP](img/phpstatus.png)
+![Statut de PHP](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/phpstatus.png)
 
 ```bash
 systemctl status nginx
 ```
-![Statut de NGINX](img/nginxstatus.png)
+![Statut de NGINX](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/nginxstatus.png)
 
 ### Vérification du pare-feu UFW
 ```bash
 sudo ufw status verbose
 ```
-![Statut de UFW](img/ufwports.png)
+![Statut de UFW](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/ufwports.png)
 
 ### Vérification du service DHCP
 ```bash
 systemctl status isc-dhcp-server
 ```
-![Statut du serveur DHCP](img/dhcpstatus.png)
+![Statut du serveur DHCP](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/dhcpstatus.png)
 
 ### Interface Nextcloud
-![Interface Nextcloud](img/nextcloudstatus.png)
+![Interface Nextcloud](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/nextcloudstatus.png)
 
 ---
 
@@ -692,19 +692,19 @@ top
 ```bash
 systemctl status mariadb
 ```
-![Statut de MariaDB](img/mariadb_status.png)
+![Statut de MariaDB](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/mariadb_status.png)
 
 ### Liste des bases de données
 ```bash
 mysql -u admin -padmin -e "SHOW DATABASES;"
 ```
-![Bases de données](img/databases.png)
+![Bases de données](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/databases.png)
 
 ### Test de connexion depuis srv-main
 ```bash
 mysql -h 192.168.10.106 -u nextclouduser -pnext -e "SHOW TABLES FROM nextcloud;"
 ```
-![Test de connexion](img/tables.png)
+![Test de connexion](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/tables.png)
 
 ---
 
