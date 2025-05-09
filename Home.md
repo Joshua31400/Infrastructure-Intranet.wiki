@@ -21,7 +21,7 @@ Créer une plateforme interne d'entreprise intégrant :
 - `srv-main`: `192.168.10.105`
 - `srv-db`: `192.168.10.106`
 
-![Schéma d'architecture réseau](img/architecture.svg)
+![Architecture](https://github.com/Joshua31400/Infrastructure-Intranet/raw/main/config/img/architecture.svg)
 
 ## Bonnes pratiques implémentées
 
